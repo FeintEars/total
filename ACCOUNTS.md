@@ -154,6 +154,7 @@ Earns tracks assets that the bot can't read through an API. You enter each asset
 Currently Earns supports only these currencies:
 
 - `USDT`
+- `USDC`
 - `GRAM`
 - `SOL`
 - `XAUT`

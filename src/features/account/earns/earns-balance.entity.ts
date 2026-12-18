@@ -11,7 +11,13 @@ import {
 } from 'typeorm';
 import { Earns } from './earns.entity.js';
 
-export const EARNS_CURRENCIES = ['USDT', 'GRAM', 'SOL', 'XAUT'] as const;
+export const EARNS_CURRENCIES = [
+  'USDT',
+  'USDC',
+  'GRAM',
+  'SOL',
+  'XAUT',
+] as const;
 export type EarnsCurrency = (typeof EARNS_CURRENCIES)[number];
 
 @Entity('accounts_earns_balances')
