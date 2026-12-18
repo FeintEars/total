@@ -147,7 +147,7 @@ Requests are signed with the `X-BAPI-API-KEY`, `X-BAPI-TIMESTAMP`, `X-BAPI-RECV-
 
 ---
 
-## Earns (Telegram Walt)
+## Earns (Telegram Walt, Trust Wallet)
 
 Earns tracks assets that the bot can't read through an API. You enter each asset by hand together with its APY, and the bot grows the amount by that APY between your updates.
 
